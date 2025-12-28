@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://deploying-backend-2-ble1.onrender.com/api", // backend URL
+  baseURL: "http://localhost:5000/api", // backend URL
 });
 
 API.interceptors.request.use((req) => {
